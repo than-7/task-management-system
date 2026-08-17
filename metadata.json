@@ -1,0 +1,6 @@
+{
+  "name": "Task Management System",
+  "description": "Full-stack Task Management System with user authentication, task CRUD, status workflows, due dates, admin oversight, and real-time updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
